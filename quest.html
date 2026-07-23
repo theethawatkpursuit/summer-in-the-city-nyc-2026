@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beach Quest | Summer In The City</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Cleaned Google Fonts Links -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" 
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-logo">SUMMER IN THE CITY</div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="beaches.html">Beaches</a>
+      <a href="quest.html">Beach Quest</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+
+    <section class="page-header">
+      <p class="eyebrow brown">Gamified NYC Beach Guide</p>
+      <h1>Complete your summer quests.</h1>
+      <p>
+        Earn badges by visiting beaches, completing missions, trying local food,
+        checking safety conditions, and exploring New York City’s shorelines.
+      </p>
+    </section>
+
+    <section class="quest-dashboard">
+      <div class="quest-stat">
+        <h3>Your Level</h3>
+        <p id="userLevel">Level 1 Explorer</p>
+      </div>
+
+      <div class="quest-stat">
+        <h3>Points</h3>
+        <p id="userPoints">0</p>
+      </div>
+
+      <div class="quest-stat">
+        <h3>Badges</h3>
+        <p id="userBadges">0 unlocked</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Available Beach Quests</h2>
+      <div id="questList" class="quest-grid"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Summer In The City: NYC Beach Quest</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

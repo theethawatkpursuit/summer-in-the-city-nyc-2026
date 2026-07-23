@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYC Beaches | Summer In The City</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Cleaned Google Fonts Links -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" 
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-logo">SUMMER IN THE CITY</div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index2.html">Info</a>
+      <a href="beaches.html">Beaches</a>
+      <a href="quest.html">Beach Quest</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+
+    <section class="page-header">
+      <p class="eyebrow brown">NYC Beach Tracker</p>
+      <h1>Choose your beach.</h1>
+      <p>
+        Compare crowd levels, water conditions, transit, events, accessibility,
+        parking, and best activities for the current weather.
+      </p>
+    </section>
+
+    <section class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="Low">Low Crowd</button>
+      <button class="filter-btn" data-filter="Medium">Medium Crowd</button>
+      <button class="filter-btn" data-filter="High">High Crowd</button>
+    </section>
+
+    <section id="allBeaches" class="beach-grid"></section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Summer In The City: NYC Beach Quest</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
